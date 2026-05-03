@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+ <h2> Javscript class </h2>
+     <p> how to use a javascript class.</p>
+
+     <p id="student1"></p>
+     <p id="student2"></p>
+
+     <script>
+         class Student {
+             constructor(name, age) {
+                 this.name = name;
+                 this.age = age;
+             }
+            
+         }
+
+         const student1 = new Student("bella", 19);
+         const student2 = new Student("gautam", 16);
+
+         document.getElementById("student1").innerHTML
+          = "my name is " + student1.name + " . i was born in " + student1.year 
+          + " and i am " + student1.age + " years old.";
+         document.getElementById("student2").innerHTML
+          = "my name is " + student2.name + " . i was born in " + student2.year 
+          + " and i am " + student2.age + " years old.";
+     </script>
+</body>
+
+</html>
